@@ -27,6 +27,6 @@ if (toggle && navigation) {
   form.addEventListener('submit', event => {
     event.preventDefault();
     const status = form.querySelector('.form-status');
-    if (status) status.textContent = 'ご入力ありがとうございます。現在、送信処理は未接続です。入力内容は送信されていません。';
+    if (status) status.textContent = 'このフォームからの送信は、現在ご利用いただけません。お問い合わせはメールでお願いします。';
   });
 });

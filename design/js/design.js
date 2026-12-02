@@ -21,4 +21,4 @@ document.addEventListener('click', event => {
   if (!event.target.closest('.header')) closeMenu();
 });
 window.matchMedia('(min-width: 1081px)').addEventListener('change', closeMenu);
-document.querySelector('form').addEventListener('submit', event => event.preventDefault());
+

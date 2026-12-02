@@ -23,10 +23,3 @@ if (toggle && navigation) {
   window.matchMedia('(min-width: 1100px)').addEventListener('change', closeMenu);
 }
 
- document.querySelectorAll('form').forEach(form => {
-  form.addEventListener('submit', event => {
-    event.preventDefault();
-    const status = form.querySelector('.form-status');
-    if (status) status.textContent = 'このフォームからの送信は、現在ご利用いただけません。お問い合わせはメールでお願いします。';
-  });
-});

@@ -15,3 +15,19 @@
 .card-arrow .ui-arrow,.card-arrow.ui-arrow{width:18px;height:18px}
 .step .ui-arrow{width:14px;height:14px}
 .service-top .ui-arrow{width:14px;height:14px}
+
+.work-caption{font-family:"Noto Sans JP","Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,sans-serif!important;font-size:11px!important;font-weight:500;line-height:1.8;color:var(--muted);letter-spacing:0!important;margin:0 0 12px!important}
+.price-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.price-card{min-width:0;padding:25px 27px 23px;border:1px solid var(--line);border-radius:10px;background:var(--panel)}
+.price-card-featured{border-color:#b6d95e;box-shadow:inset 4px 0 0 var(--lime)}
+.price-card h3{font-size:20px;line-height:1.55;letter-spacing:-.035em;margin:0 0 19px}
+.price-list{margin:0;padding:0}
+.price-list>div{display:grid;grid-template-columns:minmax(112px,.75fr) minmax(0,1.25fr);align-items:start;gap:14px;padding:12px 0;border-top:1px solid var(--line)}
+.price-list dt{font-size:11px;line-height:1.8;color:var(--muted);font-weight:500}
+.price-list dd{margin:0;text-align:right;font-size:17px;line-height:1.55;font-weight:800;letter-spacing:-.025em;overflow-wrap:anywhere}
+.price-list dd span{display:block;font-size:10px;line-height:1.7;color:var(--muted);font-weight:500;letter-spacing:0}
+.price-list dd.price-consult{font-size:20px;color:var(--green)}
+.price-example{display:inline-block;margin-top:12px;color:var(--muted);font-size:10px;line-height:1.8;text-decoration:underline;text-decoration-color:#aab4bd;text-underline-offset:3px}
+.price-example:hover{color:var(--rose);text-decoration-color:currentColor}
+@media(max-width:1080px){.price-card{padding:22px 23px}.price-list>div{grid-template-columns:minmax(100px,.8fr) minmax(0,1.2fr);gap:10px}}
+@media(max-width:700px){.price-grid{grid-template-columns:1fr;gap:12px}.price-card{padding:20px 18px;border-radius:8px}.price-card h3{font-size:18px;margin-bottom:15px}.price-list>div{grid-template-columns:minmax(108px,.85fr) minmax(0,1.15fr);gap:10px;padding:11px 0}.price-list dt{font-size:11px}.price-list dd{font-size:16px}.price-example{font-size:10px}.work-caption{font-size:10px!important}}

@@ -8,3 +8,10 @@
 .work-kind{font:10px Arial,sans-serif;letter-spacing:.14em;margin:16px 0 6px;color:var(--muted)}
 .work-card h3{margin:0 0 8px;font-size:22px;letter-spacing:.02em}
 .work-link{font-size:13px;font-weight:700;border-bottom:1px solid currentColor}
+
+
+.ui-arrow{width:1em;height:1em;display:inline-block;vertical-align:-0.12em;flex:none;overflow:visible}
+.button>.ui-arrow,.button .ui-arrow{width:18px;height:18px}
+.card-arrow .ui-arrow,.card-arrow.ui-arrow{width:18px;height:18px}
+.step .ui-arrow{width:14px;height:14px}
+.service-top .ui-arrow{width:14px;height:14px}

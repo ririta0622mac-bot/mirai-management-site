@@ -51,3 +51,10 @@
 .group-lead{margin:4px 0 28px;max-width:60rem;font-size:13px;color:var(--muted);line-height:1.95}
 .profile-content>.tiny-label{margin-bottom:0}
 .profile-kana{margin:6px 0 14px;font-size:12px;color:var(--muted);letter-spacing:.03em}
+
+
+.ui-arrow{width:1em;height:1em;display:inline-block;vertical-align:-0.12em;flex:none;overflow:visible}
+.button>.ui-arrow,.button .ui-arrow{width:18px;height:18px}
+.card-arrow .ui-arrow,.card-arrow.ui-arrow{width:18px;height:18px}
+.step .ui-arrow{width:14px;height:14px}
+.service-top .ui-arrow{width:14px;height:14px}

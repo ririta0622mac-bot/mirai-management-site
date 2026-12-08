@@ -33,3 +33,13 @@
 @media(max-width:700px){.price-grid{grid-template-columns:1fr;gap:12px}.price-card{padding:20px 18px;border-radius:8px}.price-card h3{font-size:18px;margin-bottom:15px}.price-list>div{grid-template-columns:minmax(108px,.85fr) minmax(0,1.15fr);gap:10px;padding:11px 0}.price-list dt{font-size:11px}.price-list dd{font-size:16px}.price-example{font-size:10px}.work-caption{font-size:10px!important}}
 
 .form-status{font-size:12px;margin-top:16px;color:var(--green)}.form-status:empty{display:none}
+
+/* Logo image (header / footer) */
+.brand-logo{display:block;height:46px;width:auto;flex-shrink:0}
+.brand-sub{font-size:11px;font-weight:700;letter-spacing:.04em;line-height:1.4;padding-left:14px;border-left:1px solid var(--line);color:var(--ink)}
+.brand-sub span{font-size:9px;letter-spacing:.07em;color:var(--muted)}
+.footer-brand{width:auto;font-size:inherit;letter-spacing:0}
+.footer-logo{display:block;height:54px;width:auto;max-width:100%}
+.footer-sub{display:block;margin-top:12px;font:700 11px/1.4 "Noto Sans JP",sans-serif;letter-spacing:.06em;color:#c4cdd4}
+@media(max-width:1080px){.brand-logo{height:40px}}
+@media(max-width:760px){.brand-logo{height:36px}.brand-sub{display:none}.footer-logo{height:46px}}

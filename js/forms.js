@@ -4,7 +4,7 @@
  * ACCESS_KEY is the public key Web3Forms emails to info@miraimgmt.com (safe to publish).
  * Until a real key is pasted here, forms show the mail fallback and do not send.
  */
-const ACCESS_KEY = 'PASTE_WEB3FORMS_ACCESS_KEY_HERE';
+const ACCESS_KEY = 'b2f0db4d-ec9c-4183-a65f-9f71ea40ae60';
 const ENDPOINT = 'https://api.web3forms.com/submit';
 const MAIL = 'info@miraimgmt.com';
 const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;

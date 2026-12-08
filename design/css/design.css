@@ -31,3 +31,5 @@
 .price-example:hover{color:var(--rose);text-decoration-color:currentColor}
 @media(max-width:1080px){.price-card{padding:22px 23px}.price-list>div{grid-template-columns:minmax(100px,.8fr) minmax(0,1.2fr);gap:10px}}
 @media(max-width:700px){.price-grid{grid-template-columns:1fr;gap:12px}.price-card{padding:20px 18px;border-radius:8px}.price-card h3{font-size:18px;margin-bottom:15px}.price-list>div{grid-template-columns:minmax(108px,.85fr) minmax(0,1.15fr);gap:10px;padding:11px 0}.price-list dt{font-size:11px}.price-list dd{font-size:16px}.price-example{font-size:10px}.work-caption{font-size:10px!important}}
+
+.form-status{font-size:12px;margin-top:16px;color:var(--green)}.form-status:empty{display:none}

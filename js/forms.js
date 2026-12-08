@@ -48,8 +48,7 @@ function collect(form) {
   const payload = {
     access_key: ACCESS_KEY,
     subject: 'ミライマネジメントHPからのお問い合わせ（' + name + '）',
-    from_name: 'ミライマネジメントHP（' + name + '）',
-    botcheck: !!(form.querySelector('[name="botcheck"]') || {}).checked
+    from_name: 'ミライマネジメントHP（' + name + '）'
   };
   const email = form.querySelector('input[type="email"]');
   if (email && email.value) payload.replyto = email.value;
